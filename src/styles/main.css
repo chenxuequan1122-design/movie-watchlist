@@ -207,4 +207,60 @@ body {
   flex-wrap: wrap;
   margin-top: 0.5rem;
 }
+
+/* Home page header, controls and status messages */
+.page-header {
+  margin-bottom: 1.25rem;
+}
+
+.page-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.page-subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.controls-bar {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.control-input,
+.control-select {
+  background-color: var(--surface-color);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 0.55rem 0.85rem;
+  font-size: 0.95rem;
+}
+
+.control-input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.control-input::placeholder {
+  color: var(--text-muted);
+}
+
+.status-message {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+  margin-top: 1.5rem;
+}
+
+.error-message {
+  border-color: var(--danger);
+  color: #fca5a5;
+}
 }
